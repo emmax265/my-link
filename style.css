@@ -1,0 +1,116 @@
+/* style.css */
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #f3f4f6;
+}
+
+/* Total Cards */
+.total-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  padding: 24px 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Add Button */
+.add-btn {
+  width: 100%;
+  background-color: #15803d;
+  color: white;
+  font-weight: 600;
+  padding: 20px;
+  border-radius: 24px;
+  font-size: 1.125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  box-shadow: 0 10px 15px -3px rgb(21 128 61 / 0.3);
+  transition: all 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #166534;
+  transform: translateY(-2px);
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Inputs */
+.input-label {
+  display: block;
+  color: #4b5563;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.input-field {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  padding: 16px 20px;
+  font-size: 1.1rem;
+  transition: border 0.2s;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.1);
+}
+
+/* Buttons */
+.cancel-btn {
+  flex: 1;
+  padding: 16px;
+  background: white;
+  border: 1px solid #d1d5db;
+  color: #4b5563;
+  font-weight: 600;
+  border-radius: 16px;
+  transition: all 0.2s;
+}
+
+.cancel-btn:hover {
+  background: #f3f4f6;
+}
+
+.save-btn {
+  flex: 1;
+  padding: 16px;
+  background: #15803d;
+  color: white;
+  font-weight: 600;
+  border-radius: 16px;
+  transition: all 0.2s;
+}
+
+.save-btn:hover {
+  background: #166534;
+}
